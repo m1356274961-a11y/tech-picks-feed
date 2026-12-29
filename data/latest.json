@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:51:12.477Z",
+  "generatedAt": "2026-12-29T21:46:59.992Z",
   "weekStart": "2026-12-22",
   "source": "tech-picks-feed",
   "github": [
@@ -8,8 +8,8 @@
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 11626,
-      "forks": 1273,
+      "stars": 11948,
+      "forks": 1316,
       "lang": "Rust",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
@@ -20,8 +20,8 @@
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 7988,
-      "forks": 1250,
+      "stars": 8027,
+      "forks": 1264,
       "lang": "Go",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
@@ -32,8 +32,8 @@
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
-      "stars": 6504,
-      "forks": 355,
+      "stars": 6784,
+      "forks": 377,
       "lang": "C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
@@ -44,8 +44,8 @@
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 4685,
-      "forks": 347,
+      "stars": 4903,
+      "forks": 366,
       "lang": "JavaScript",
       "topics": [
         "automation",
@@ -60,8 +60,8 @@
       "name": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "stars": 2972,
-      "forks": 300,
+      "stars": 3082,
+      "forks": 307,
       "lang": "JavaScript",
       "topics": [
         "anthropic",
@@ -76,8 +76,8 @@
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 2129,
-      "forks": 143,
+      "stars": 2344,
+      "forks": 153,
       "lang": "C++",
       "topics": [
         "android",
@@ -89,71 +89,11 @@
     },
     {
       "rank": 7,
-      "name": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "desc": "FTLC is a C and C++ compiler",
-      "stars": 2004,
-      "forks": 128,
-      "lang": "C++",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
-      "descZh": "FTLC 是一款 C 和 C++ 编译器"
-    },
-    {
-      "rank": 8,
-      "name": "canaone-ca/canada-one",
-      "url": "https://github.com/canaone-ca/canada-one",
-      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-      "stars": 1957,
-      "forks": 4,
-      "lang": "JavaScript",
-      "topics": [
-        "accessibility",
-        "canada",
-        "city-guide"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/373104254?v=4",
-      "descZh": "探索适用于加拿大生活的九款迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。"
-    },
-    {
-      "rank": 9,
-      "name": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "stars": 1717,
-      "forks": 36,
-      "lang": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "chatgpt",
-        "claude"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/204065716?v=4",
-      "descZh": "GFlow for AI Agents — 这是一个免费的开源Windows工作室，让Claude、ChatGPT、Cursor或任何MCP/REST代理使用您自己的Google Flow账户创建图像和视频。"
-    },
-    {
-      "rank": 10,
-      "name": "brocketdesign/cat-cursor",
-      "url": "https://github.com/brocketdesign/cat-cursor",
-      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "stars": 1606,
-      "forks": 295,
-      "lang": "Swift",
-      "topics": [
-        "cat",
-        "cursor",
-        "macos"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/50971180?v=4",
-      "descZh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。"
-    },
-    {
-      "rank": 11,
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 1572,
-      "forks": 203,
+      "stars": 2132,
+      "forks": 264,
       "lang": "C",
       "topics": [
         "adb",
@@ -164,12 +104,72 @@
       "descZh": "一个完整的Android模拟器，仅需50 MB的RAM。在 Windows、Linux 和浏览器上，无需虚拟机，即可在一个进程中运行 Android 11 应用。"
     },
     {
+      "rank": 8,
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "stars": 2063,
+      "forks": 40,
+      "lang": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/204065716?v=4",
+      "descZh": "GFlow for AI Agents — 这是一个免费的开源Windows工作室，让Claude、ChatGPT、Cursor或任何MCP/REST代理使用您自己的Google Flow账户创建图像和视频。"
+    },
+    {
+      "rank": 9,
+      "name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "desc": "FTLC is a C and C++ compiler",
+      "stars": 2048,
+      "forks": 129,
+      "lang": "C++",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
+      "descZh": "FTLC 是一款 C 和 C++ 编译器"
+    },
+    {
+      "rank": 10,
+      "name": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "stars": 1956,
+      "forks": 6,
+      "lang": "JavaScript",
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/373104254?v=4",
+      "descZh": "探索适用于加拿大生活的九款迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。"
+    },
+    {
+      "rank": 11,
+      "name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "stars": 1635,
+      "forks": 297,
+      "lang": "Swift",
+      "topics": [
+        "cat",
+        "cursor",
+        "macos"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/50971180?v=4",
+      "descZh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。"
+    },
+    {
       "rank": 12,
       "name": "cihataykas/talktofit-3d-exercises",
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "stars": 1533,
-      "forks": 263,
+      "stars": 1577,
+      "forks": 274,
       "lang": "Python",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/5991381?v=4",
@@ -177,11 +177,23 @@
     },
     {
       "rank": 13,
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "stars": 1415,
+      "forks": 132,
+      "lang": "Kotlin",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
+      "descZh": "HarmonyOS 作为 arm64 Android 手机上的普通应用：无虚拟机，无需 Root"
+    },
+    {
+      "rank": 14,
       "name": "khang99kl/ai-pentest",
       "url": "https://github.com/khang99kl/ai-pentest",
       "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-      "stars": 1307,
-      "forks": 65,
+      "stars": 1306,
+      "forks": 64,
       "lang": "Python",
       "topics": [
         "ai-pentest",
@@ -192,11 +204,11 @@
       "descZh": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "adaptyteam/paywall-expert",
       "url": "https://github.com/adaptyteam/paywall-expert",
       "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "stars": 1268,
+      "stars": 1270,
       "forks": 77,
       "lang": "Python",
       "topics": [
@@ -208,12 +220,12 @@
       "descZh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并附带资金支持。"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "imetn/homelab-os",
       "url": "https://github.com/imetn/homelab-os",
       "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-      "stars": 1187,
-      "forks": 119,
+      "stars": 1195,
+      "forks": 121,
       "lang": "Go",
       "topics": [
         "homelab",
@@ -224,23 +236,39 @@
       "descZh": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
     },
     {
-      "rank": 16,
-      "name": "NarYuki/Droidmony",
-      "url": "https://github.com/NarYuki/Droidmony",
-      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 1132,
-      "forks": 102,
-      "lang": "Kotlin",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
-      "descZh": "HarmonyOS 作为 arm64 Android 手机上的普通应用：无虚拟机，无需 Root"
+      "rank": 17,
+      "name": "AgentlyLabs/OpenFactory",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "stars": 1147,
+      "forks": 144,
+      "lang": "JavaScript",
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/244372327?v=4",
+      "descZh": "AI 工厂的开放标准，在您已付费的 AI 方案上运行。在一个终端中连接 Claude Code、Codex、Grok 等：一个 AI 进行构建，另一个 AI 进行审核，而您来做出决策。"
     },
     {
-      "rank": 17,
+      "rank": 18,
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "desc": "暂无项目简介",
+      "stars": 1142,
+      "forks": 176,
+      "lang": "Lean",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/375011991?v=4",
+      "descZh": "暂无项目简介"
+    },
+    {
+      "rank": 19,
       "name": "Symbolia-Assurance/hybrid-cls-v2",
       "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "stars": 1127,
+      "stars": 1130,
       "forks": 108,
       "lang": "Python",
       "topics": [],
@@ -248,47 +276,16 @@
       "descZh": "高效的 KV 缓存和快速权重预填充，适用于编码和语言"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "name": "Revealer-team/Terminus",
       "url": "https://github.com/Revealer-team/Terminus",
       "desc": "暂无项目简介",
-      "stars": 1107,
-      "forks": 384,
+      "stars": 1124,
+      "forks": 386,
       "lang": "Objective-C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/368969472?v=4",
       "descZh": "暂无项目简介"
-    },
-    {
-      "rank": 19,
-      "name": "erfanzar/inferrax",
-      "url": "https://github.com/erfanzar/inferrax",
-      "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": 1086,
-      "forks": 87,
-      "lang": "Rust",
-      "topics": [
-        "anthropic-api",
-        "apple-silicon",
-        "inference"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/59269023?v=4",
-      "descZh": "适用于 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理和Serving引擎——在约 23 GiB 的内存中运行 95B MoE 模型"
-    },
-    {
-      "rank": 20,
-      "name": "geliatikah/robrun",
-      "url": "https://github.com/geliatikah/robrun",
-      "desc": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
-      "stars": 1057,
-      "forks": 6,
-      "lang": "CSS",
-      "topics": [
-        "download-rob-run-cheat",
-        "rob-run-cheat-overlay"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/356539795?v=4",
-      "descZh": "功能强大、免费的实用工具，旨在提升您在多个平台上畅玩热门游戏的体验。"
     }
   ],
   "juejin": [
@@ -298,10 +295,10 @@
       "url": "https://juejin.cn/post/7723798138158809097",
       "author": "狂师",
       "category": "代码人生",
-      "view": 3176,
+      "view": 3233,
       "like": 22,
       "collect": 7,
-      "hot": 1701
+      "hot": 1728
     },
     {
       "rank": 2,
@@ -309,10 +306,10 @@
       "url": "https://juejin.cn/post/7723487755476549672",
       "author": "去伪存真",
       "category": "前端",
-      "view": 1317,
-      "like": 17,
-      "collect": 23,
-      "hot": 774
+      "view": 1384,
+      "like": 18,
+      "collect": 25,
+      "hot": 819
     },
     {
       "rank": 3,
@@ -320,10 +317,10 @@
       "url": "https://juejin.cn/post/7723986923181899802",
       "author": "青鸟218",
       "category": "代码人生",
-      "view": 1238,
-      "like": 16,
+      "view": 1272,
+      "like": 17,
       "collect": 1,
-      "hot": 738
+      "hot": 765
     },
     {
       "rank": 4,
@@ -331,32 +328,32 @@
       "url": "https://juejin.cn/post/7724197178704986154",
       "author": "苏三说技术",
       "category": "AI 编程",
-      "view": 1123,
+      "view": 1153,
       "like": 15,
       "collect": 5,
-      "hot": 666
+      "hot": 675
     },
     {
       "rank": 5,
+      "title": "AI 都开始并行干活了，我才想起来给自己提效",
+      "url": "https://juejin.cn/post/7723550381817561088",
+      "author": "元兮",
+      "category": "开发工具",
+      "view": 732,
+      "like": 12,
+      "collect": 2,
+      "hot": 432
+    },
+    {
+      "rank": 6,
       "title": "Flutter 网络栈又有大改动，抽象的我想发国际友好问候，你看完你也想",
       "url": "https://juejin.cn/post/7723573279244894208",
       "author": "恋猫de小郭",
       "category": "客户端",
-      "view": 639,
+      "view": 673,
       "like": 7,
       "collect": 2,
-      "hot": 360
-    },
-    {
-      "rank": 6,
-      "title": "AI 写的代码，怎么证明它写对了",
-      "url": "https://juejin.cn/post/7723619048782020650",
-      "author": "李永宁",
-      "category": "AI 编程",
-      "view": 542,
-      "like": 7,
-      "collect": 7,
-      "hot": 351
+      "hot": 378
     },
     {
       "rank": 7,
@@ -364,21 +361,21 @@
       "url": "https://juejin.cn/post/7723569355498176538",
       "author": "苍何",
       "category": "人工智能",
-      "view": 637,
+      "view": 684,
       "like": 5,
       "collect": 2,
-      "hot": 342
+      "hot": 369
     },
     {
       "rank": 8,
-      "title": "AI 都开始并行干活了，我才想起来给自己提效",
-      "url": "https://juejin.cn/post/7723550381817561088",
-      "author": "元兮",
-      "category": "开发工具",
-      "view": 546,
-      "like": 11,
-      "collect": 1,
-      "hot": 342
+      "title": "AI 写的代码，怎么证明它写对了",
+      "url": "https://juejin.cn/post/7723619048782020650",
+      "author": "李永宁",
+      "category": "AI 编程",
+      "view": 560,
+      "like": 7,
+      "collect": 7,
+      "hot": 360
     },
     {
       "rank": 9,
@@ -386,10 +383,10 @@
       "url": "https://juejin.cn/post/7724231147341643814",
       "author": "孟健AI编程",
       "category": "代码人生",
-      "view": 473,
+      "view": 517,
       "like": 7,
       "collect": 2,
-      "hot": 297
+      "hot": 315
     },
     {
       "rank": 10,
@@ -397,32 +394,32 @@
       "url": "https://juejin.cn/post/7723550381817610240",
       "author": "HelloGitHub",
       "category": "开发工具",
-      "view": 501,
-      "like": 6,
-      "collect": 0,
-      "hot": 279
+      "view": 532,
+      "like": 7,
+      "collect": 1,
+      "hot": 297
     },
     {
       "rank": 11,
+      "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
+      "url": "https://juejin.cn/post/7724237695069683763",
+      "author": "恋猫de小郭",
+      "category": "客户端",
+      "view": 468,
+      "like": 6,
+      "collect": 2,
+      "hot": 279
+    },
+    {
+      "rank": 12,
       "title": "AI写给我的一封信 - 2026",
       "url": "https://juejin.cn/post/7723916565041283135",
       "author": "Secret_Ya",
       "category": "前端",
-      "view": 342,
+      "view": 375,
       "like": 8,
       "collect": 2,
-      "hot": 270
-    },
-    {
-      "rank": 12,
-      "title": "一个9年程序员的2026年终总结",
-      "url": "https://juejin.cn/post/7724237695069519923",
-      "author": "大数据技术派",
-      "category": "代码人生",
-      "view": 408,
-      "like": 4,
-      "collect": 3,
-      "hot": 243
+      "hot": 279
     }
   ],
   "appmiu": {
@@ -821,21 +818,13 @@
         "id": 18,
         "name": "软件应用",
         "total": 896,
-        "weekCount": 2,
+        "weekCount": 1,
         "items": [
           {
             "id": 99348,
             "title": "Windows 远程控制 Mac：CorgiDesk 免安装，直连 macOS 屏幕共享",
             "url": "https://www.ahhhhfs.com/99348/",
             "date": "2026-12-25",
-            "board": "软件应用",
-            "week": true
-          },
-          {
-            "id": 99306,
-            "title": "FotoShelf 拾影匣：将 iPhone 和 iCloud 照片备份到电脑，支持自动去重",
-            "url": "https://www.ahhhhfs.com/99306/",
-            "date": "2026-12-23",
             "board": "软件应用",
             "week": true
           }
@@ -986,8 +975,8 @@
         ]
       }
     ],
-    "count": 22,
-    "weekCount": 2
+    "count": 21,
+    "weekCount": 1
   },
   "errors": []
 }
