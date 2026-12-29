@@ -8,7 +8,7 @@ const DAYS = 7;
 const GITHUB_TOP_N = 20;
 const GITHUB_FETCH_N = 30;
 const JUEJIN_TOP_N = 12;
-// 过滤明显不适合放进榜单的刷榜仓库
+// 过滤明显不适合放进工作台的刷榜仓库
 const GITHUB_BLOCKLIST = /\bnsfw\b|18\+|porn|adult content|casino|gambling|onlyfan/i;
 const OUT = new URL('../data/latest.json', import.meta.url);
 const ZH_CACHE = new URL('../data/zh-cache.json', import.meta.url);
@@ -128,7 +128,7 @@ async function attachChineseDesc(rows) {
           r.descZh = zh;
           cache[r.desc] = zh;
         } catch (e) {
-          r.descZh = r.desc; // 实在翻不了就显示原文
+          r.descZh = r.desc; // 实在翻不了就显示原文，页面会标注
         }
       }
     }
@@ -156,7 +156,7 @@ async function fetchGithub() {
       rank: rows.length + 1,
       name: repo.full_name,
       url: repo.html_url,
-      desc: desc || NO_DESC,
+      desc: desc || '暂无项目简介',
       stars: repo.stargazers_count,
       forks: repo.forks_count,
       lang: repo.language || '未标注',
@@ -231,6 +231,73 @@ async function fetchJuejin(categories) {
   return rows;
 }
 
+// ---------- APP喵（WordPress REST API）：各板块一周内发布的内容 ----------
+
+const APPMIU_BASE = 'https://www.appmiu.com/wp-json/wp/v2';
+const APPMIU_BOARD_MAX = 8;      // 一级板块最多取几个
+const APPMIU_WEEK_MAX = 6;       // 单个板块一周内的条数上限
+const APPMIU_FALLBACK = 3;       // 该板块本周没新文时，退回显示最近几条
+
+function decodeWp(html) {
+  return decodeEntities(String(html || ''))
+    .replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/<[^>]+>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+async function wpJSON(path) {
+  const res = await fetch(`${APPMIU_BASE}/${path}`, {
+    headers: { 'User-Agent': UA, Accept: 'application/json' },
+  });
+  if (!res.ok) throw new Error(`APP喵 ${path} 返回 ${res.status}`);
+  return res.json();
+}
+
+async function fetchAppmiu() {
+  const boards = await wpJSON(
+    'categories?parent=0&per_page=100&orderby=count&order=desc&_fields=id,name,count',
+  );
+  const cutoff = Date.now() - DAYS * 86400000;
+  const out = [];
+
+  for (const board of boards.slice(0, APPMIU_BOARD_MAX)) {
+    let posts;
+    try {
+      posts = await wpJSON(
+        `posts?categories=${board.id}&per_page=15&orderby=date&order=desc&_fields=id,date,link,title`,
+      );
+    } catch {
+      continue; // 单个板块失败不影响整体
+    }
+    const rows = posts
+      .map((p) => ({
+        id: p.id,
+        title: decodeWp(p.title?.rendered),
+        url: p.link,
+        date: String(p.date || '').slice(0, 10),
+        board: decodeWp(board.name),
+      }))
+      .filter((r) => r.title && r.url);
+    if (!rows.length) continue;
+
+    const week = rows.filter((r) => Date.parse(`${r.date}T00:00:00+08:00`) >= cutoff);
+    const picked = week.length ? week.slice(0, APPMIU_WEEK_MAX) : rows.slice(0, APPMIU_FALLBACK);
+    out.push({
+      id: board.id,
+      name: decodeWp(board.name),
+      total: board.count || 0,
+      weekCount: Math.min(week.length, APPMIU_WEEK_MAX),
+      items: picked.map((r) => ({ ...r, week: week.some((w) => w.id === r.id) })),
+    });
+  }
+
+  const count = out.reduce((n, b) => n + b.items.length, 0);
+  const weekCount = out.reduce((n, b) => n + b.weekCount, 0);
+  return { boards: out, count, weekCount };
+}
+
 async function main() {
   const weekStart = isoDate(new Date(Date.now() - DAYS * 86400000));
   const result = {
@@ -239,12 +306,14 @@ async function main() {
     source: 'tech-picks-feed',
     github: [],
     juejin: [],
+    appmiu: { boards: [], count: 0, weekCount: 0 },
     errors: [],
   };
 
-  const [github, juejin] = await Promise.allSettled([
+  const [github, juejin, appmiu] = await Promise.allSettled([
     fetchGithub(),
     fetchCategories().then(fetchJuejin),
+    fetchAppmiu(),
   ]);
 
   if (github.status === 'fulfilled') {
@@ -261,27 +330,32 @@ async function main() {
   if (juejin.status === 'fulfilled') result.juejin = juejin.value;
   else result.errors.push(`掘金：${juejin.reason?.message || juejin.reason}`);
 
+  if (appmiu.status === 'fulfilled') result.appmiu = appmiu.value;
+  else result.errors.push(`APP喵：${appmiu.reason?.message || appmiu.reason}`);
+
   // 单个来源失败时沿用上一份结果，避免页面直接空掉
   if (existsSync(OUT) && result.errors.length) {
     try {
       const prev = JSON.parse(readFileSync(OUT, 'utf8'));
       if (!result.github.length) result.github = prev.github || [];
       if (!result.juejin.length) result.juejin = prev.juejin || [];
+      if (!result.appmiu.count && prev.appmiu) result.appmiu = prev.appmiu;
       result.stale = true;
     } catch {
       /* 忽略旧数据读取失败 */
     }
   }
 
-  if (!result.github.length && !result.juejin.length) {
-    console.error('两个来源都没有数据：', result.errors.join(' | '));
+  if (!result.github.length && !result.juejin.length && !result.appmiu.count) {
+    console.error('三个来源都没有数据：', result.errors.join(' | '));
     process.exit(1);
   }
 
   mkdirSync(new URL('../data/', import.meta.url), { recursive: true });
   writeFileSync(OUT, `${JSON.stringify(result, null, 2)}\n`, 'utf8');
   console.log(
-    `已生成 data/latest.json：GitHub ${result.github.length} 条，掘金 ${result.juejin.length} 条` +
+    `已生成 data/latest.json：GitHub ${result.github.length} 条，掘金 ${result.juejin.length} 条，` +
+      `APP喵 ${result.appmiu.boards.length} 个板块 / ${result.appmiu.count} 条` +
       (result.errors.length ? `；异常 ${result.errors.join(' | ')}` : ''),
   );
 }
