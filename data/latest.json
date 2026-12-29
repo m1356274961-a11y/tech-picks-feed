@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:13:25.301Z",
+  "generatedAt": "2026-12-29T08:24:59.192Z",
   "weekStart": "2026-12-22",
   "source": "tech-picks-feed",
   "github": [
@@ -8,8 +8,8 @@
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 11172,
-      "forks": 1215,
+      "stars": 11187,
+      "forks": 1217,
       "lang": "Rust",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
@@ -20,7 +20,7 @@
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 7876,
+      "stars": 7881,
       "forks": 1224,
       "lang": "Go",
       "topics": [],
@@ -32,8 +32,8 @@
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
-      "stars": 6268,
-      "forks": 337,
+      "stars": 6280,
+      "forks": 338,
       "lang": "C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
@@ -44,8 +44,8 @@
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 4492,
-      "forks": 318,
+      "stars": 4501,
+      "forks": 319,
       "lang": "JavaScript",
       "topics": [
         "automation",
@@ -60,7 +60,7 @@
       "name": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "stars": 2758,
+      "stars": 2773,
       "forks": 290,
       "lang": "JavaScript",
       "topics": [
@@ -76,7 +76,7 @@
       "name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
       "desc": "FTLC is a C and C++ compiler",
-      "stars": 1964,
+      "stars": 1965,
       "forks": 123,
       "lang": "C++",
       "topics": [],
@@ -104,7 +104,7 @@
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 1887,
+      "stars": 1893,
       "forks": 133,
       "lang": "C++",
       "topics": [
@@ -120,7 +120,7 @@
       "name": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "stars": 1560,
+      "stars": 1562,
       "forks": 282,
       "lang": "Swift",
       "topics": [
@@ -136,7 +136,7 @@
       "name": "cihataykas/talktofit-3d-exercises",
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "stars": 1506,
+      "stars": 1508,
       "forks": 259,
       "lang": "Python",
       "topics": [],
@@ -220,7 +220,7 @@
       "name": "erfanzar/inferrax",
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": 1075,
+      "stars": 1076,
       "forks": 85,
       "lang": "Rust",
       "topics": [
@@ -266,7 +266,7 @@
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 1029,
+      "stars": 1042,
       "forks": 135,
       "lang": "C",
       "topics": [
@@ -282,7 +282,7 @@
       "name": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": 989,
+      "stars": 990,
       "forks": 123,
       "lang": "JavaScript",
       "topics": [
@@ -301,10 +301,10 @@
       "url": "https://juejin.cn/post/7723798138158809097",
       "author": "狂师",
       "category": "代码人生",
-      "view": 2776,
+      "view": 2758,
       "like": 20,
       "collect": 7,
-      "hot": 1485
+      "hot": 1476
     },
     {
       "rank": 2,
@@ -312,7 +312,7 @@
       "url": "https://juejin.cn/post/7723487755476549672",
       "author": "去伪存真",
       "category": "前端",
-      "view": 1171,
+      "view": 1165,
       "like": 14,
       "collect": 19,
       "hot": 684
@@ -323,10 +323,10 @@
       "url": "https://juejin.cn/post/7723986923181899802",
       "author": "青鸟218",
       "category": "代码人生",
-      "view": 1028,
+      "view": 1016,
       "like": 15,
       "collect": 1,
-      "hot": 639
+      "hot": 630
     },
     {
       "rank": 4,
@@ -334,7 +334,7 @@
       "url": "https://juejin.cn/post/7724197178704986154",
       "author": "苏三说技术",
       "category": "AI 编程",
-      "view": 860,
+      "view": 848,
       "like": 12,
       "collect": 3,
       "hot": 513
@@ -356,7 +356,7 @@
       "url": "https://juejin.cn/post/7723619048782020650",
       "author": "李永宁",
       "category": "AI 编程",
-      "view": 462,
+      "view": 461,
       "like": 6,
       "collect": 5,
       "hot": 306
@@ -367,7 +367,7 @@
       "url": "https://juejin.cn/post/7723569355498176538",
       "author": "苍何",
       "category": "人工智能",
-      "view": 538,
+      "view": 536,
       "like": 5,
       "collect": 2,
       "hot": 297
@@ -378,10 +378,10 @@
       "url": "https://juejin.cn/post/7723550381817561088",
       "author": "元兮",
       "category": "开发工具",
-      "view": 420,
+      "view": 419,
       "like": 8,
       "collect": 1,
-      "hot": 261
+      "hot": 252
     },
     {
       "rank": 9,
@@ -389,7 +389,7 @@
       "url": "https://juejin.cn/post/7723550381817610240",
       "author": "HelloGitHub",
       "category": "开发工具",
-      "view": 424,
+      "view": 423,
       "like": 5,
       "collect": 0,
       "hot": 234
@@ -411,7 +411,7 @@
       "url": "https://juejin.cn/post/7724231147341643814",
       "author": "孟健AI编程",
       "category": "代码人生",
-      "view": 341,
+      "view": 332,
       "like": 5,
       "collect": 1,
       "hot": 198
@@ -422,7 +422,7 @@
       "url": "https://juejin.cn/post/7723916565041283135",
       "author": "Secret_Ya",
       "category": "前端",
-      "view": 263,
+      "view": 261,
       "like": 6,
       "collect": 1,
       "hot": 198
@@ -459,6 +459,22 @@
             "date": "2026-07-07",
             "board": "资源",
             "week": false
+          },
+          {
+            "id": 34692,
+            "title": "[macOS]Adobe Acrobat DC Pro v26.001.21431 + Adobe Activation Tool，PDF编辑修改查看神器",
+            "url": "https://www.appmiu.com/34692.html",
+            "date": "2026-05-25",
+            "board": "资源",
+            "week": false
+          },
+          {
+            "id": 34650,
+            "title": "APP喵的电报频道，速速关注 @amiaoapp",
+            "url": "https://www.appmiu.com/34650.html",
+            "date": "2026-05-20",
+            "board": "资源",
+            "week": false
           }
         ]
       },
@@ -489,6 +505,22 @@
             "title": "找剧AI：影视搜索与更新日历网站",
             "url": "https://www.appmiu.com/46571.html",
             "date": "2026-12-01",
+            "board": "网站",
+            "week": false
+          },
+          {
+            "id": 46567,
+            "title": "白鸟社：清爽的漫画、番剧与轻小说小站",
+            "url": "https://www.appmiu.com/46567.html",
+            "date": "2026-11-30",
+            "board": "网站",
+            "week": false
+          },
+          {
+            "id": 46556,
+            "title": "洛雪TV：支持 4K/HDR 与多网盘聚合的高颜值免费在线影视站",
+            "url": "https://www.appmiu.com/46556.html",
+            "date": "2026-11-29",
             "board": "网站",
             "week": false
           }
@@ -523,6 +555,22 @@
             "date": "2026-12-07",
             "board": "软件",
             "week": false
+          },
+          {
+            "id": 46577,
+            "title": "YouTube Plus：iOS 播放器与 Shorts 自定义插件",
+            "url": "https://www.appmiu.com/46577.html",
+            "date": "2026-12-03",
+            "board": "软件",
+            "week": false
+          },
+          {
+            "id": 46563,
+            "title": "NewTube：给手机用的 SmartTube 内核 YouTube 客户端",
+            "url": "https://www.appmiu.com/46563.html",
+            "date": "2026-11-29",
+            "board": "软件",
+            "week": false
           }
         ]
       },
@@ -553,6 +601,22 @@
             "title": "蛐蛐 (QuQu)：你可以像和朋友聊天一样写作,说的内容被实时、精准地转换成文字。开源免费的 Wispr Flow 替代方案，为中文而生的智能语音工作流",
             "url": "https://www.appmiu.com/33158.html",
             "date": "2025-10-05",
+            "board": "智能AI",
+            "week": false
+          },
+          {
+            "id": 33151,
+            "title": "AIMangaStudio：一个利用 AI 制作漫画的工具，支持脚本创作、分镜设计和角色风格控制",
+            "url": "https://www.appmiu.com/33151.html",
+            "date": "2025-10-05",
+            "board": "智能AI",
+            "week": false
+          },
+          {
+            "id": 33048,
+            "title": "SwanLab：开源AI模型训练记录工具，使用顶尖的MLOps工具，改进AI开发团队模型训练流程。同时支持云端/离线使用，适配40+主流AI训练框架",
+            "url": "https://www.appmiu.com/33048.html",
+            "date": "2025-09-29",
             "board": "智能AI",
             "week": false
           }
@@ -587,6 +651,22 @@
             "date": "2026-10-26",
             "board": "游戏",
             "week": false
+          },
+          {
+            "id": 35136,
+            "title": "Lost and Found Co.失物招领公司",
+            "url": "https://www.appmiu.com/35136.html",
+            "date": "2026-10-25",
+            "board": "游戏",
+            "week": false
+          },
+          {
+            "id": 35032,
+            "title": "苹果骑士3，Apple Knight 3 v1.0.1 APK 已解锁直装版",
+            "url": "https://www.appmiu.com/35032.html",
+            "date": "2026-10-02",
+            "board": "游戏",
+            "week": false
           }
         ]
       },
@@ -617,6 +697,22 @@
             "title": "ChinaTextbook：收集整理所有小初高、大学PDF教材",
             "url": "https://www.appmiu.com/31298.html",
             "date": "2025-05-14",
+            "board": "教程",
+            "week": false
+          },
+          {
+            "id": 30766,
+            "title": "阿喵rime的使用心得：个人词库备份，相关设置，界面修改等记录",
+            "url": "https://www.appmiu.com/30766.html",
+            "date": "2025-04-27",
+            "board": "教程",
+            "week": false
+          },
+          {
+            "id": 29724,
+            "title": "Docker入门教程：全面学习Docker安装、命令与实战应用，供了丰富的实战案例，帮助用户从基础到进阶快速掌握Docker的使用",
+            "url": "https://www.appmiu.com/29724.html",
+            "date": "2025-01-06",
             "board": "教程",
             "week": false
           }
@@ -651,12 +747,250 @@
             "date": "2026-10-06",
             "board": "电视盒子",
             "week": false
+          },
+          {
+            "id": 35023,
+            "title": "MiniReel：第三方免费无广告红果短剧播放器•[ 支持安卓、安卓盒子/TV、Windows端、Mac端]",
+            "url": "https://www.appmiu.com/35023.html",
+            "date": "2026-09-30",
+            "board": "电视盒子",
+            "week": false
+          },
+          {
+            "id": 34969,
+            "title": "PodBox：为电视盒子和旧安卓设备打造的轻量播客播放器",
+            "url": "https://www.appmiu.com/34969.html",
+            "date": "2026-09-18",
+            "board": "电视盒子",
+            "week": false
           }
         ]
       }
     ],
-    "count": 21,
+    "count": 35,
     "weekCount": 0
+  },
+  "ahhhhfs": {
+    "boards": [
+      {
+        "id": 109,
+        "name": "在线工具",
+        "total": 3332,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 99185,
+            "title": "Free Book Translator：用 AI 翻译整本 EPUB 和 PDF 电子书，支持双语对照",
+            "url": "https://www.ahhhhfs.com/99185/",
+            "date": "2026-12-16",
+            "board": "在线工具",
+            "week": false
+          },
+          {
+            "id": 80103,
+            "title": "巴菲特致股东的信：1956–2026 年中文全文与在线知识库",
+            "url": "https://www.ahhhhfs.com/80103/",
+            "date": "2026-12-02",
+            "board": "在线工具",
+            "week": false
+          },
+          {
+            "id": 98723,
+            "title": "Scrubshot：开源截图自动打码工具，本地识别手机号、身份证和 API Key",
+            "url": "https://www.ahhhhfs.com/98723/",
+            "date": "2026-11-26",
+            "board": "在线工具",
+            "week": false
+          },
+          {
+            "id": 98435,
+            "title": "PDF 打码工具 AnyRedact：AI 识别敏感信息，导出后还能恢复吗？",
+            "url": "https://www.ahhhhfs.com/98435/",
+            "date": "2026-11-06",
+            "board": "在线工具",
+            "week": false
+          },
+          {
+            "id": 27994,
+            "title": "直播源格式转换：TXT转M3U、M3U转TXT在线工具",
+            "url": "https://www.ahhhhfs.com/27994/",
+            "date": "2026-10-18",
+            "board": "在线工具",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "软件应用",
+        "total": 896,
+        "weekCount": 2,
+        "items": [
+          {
+            "id": 99348,
+            "title": "Windows 远程控制 Mac：CorgiDesk 免安装，直连 macOS 屏幕共享",
+            "url": "https://www.ahhhhfs.com/99348/",
+            "date": "2026-12-25",
+            "board": "软件应用",
+            "week": true
+          },
+          {
+            "id": 99306,
+            "title": "FotoShelf 拾影匣：将 iPhone 和 iCloud 照片备份到电脑，支持自动去重",
+            "url": "https://www.ahhhhfs.com/99306/",
+            "date": "2026-12-23",
+            "board": "软件应用",
+            "week": true
+          }
+        ]
+      },
+      {
+        "id": 8160,
+        "name": "AI 工具",
+        "total": 643,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 98625,
+            "title": "DS Bot：开源多 AI Agent 协作工具，让不同 AI 助手分工完成任务",
+            "url": "https://www.ahhhhfs.com/98625/",
+            "date": "2026-11-17",
+            "board": "AI 工具",
+            "week": false
+          },
+          {
+            "id": 84113,
+            "title": "录阶 LuJie CareerKit：开源 AI简历工具，支持 JD 匹配与模拟面试",
+            "url": "https://www.ahhhhfs.com/84113/",
+            "date": "2026-10-10",
+            "board": "AI 工具",
+            "week": false
+          },
+          {
+            "id": 64828,
+            "title": "Kaze AI：AI 图片与视频生成平台，支持 Chat Edit 与 Watermark Removal API",
+            "url": "https://www.ahhhhfs.com/64828/",
+            "date": "2026-09-22",
+            "board": "AI 工具",
+            "week": false
+          },
+          {
+            "id": 40532,
+            "title": "Cursor AI 编程工具：Agent、Origin 代码托管与 GitHub 同步",
+            "url": "https://www.ahhhhfs.com/40532/",
+            "date": "2026-08-19",
+            "board": "AI 工具",
+            "week": false
+          },
+          {
+            "id": 82056,
+            "title": "Dayflow AI 时间追踪工具：Mac 自动生成工作日志与周报",
+            "url": "https://www.ahhhhfs.com/82056/",
+            "date": "2026-08-17",
+            "board": "AI 工具",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 3977,
+        "name": "开发者项目",
+        "total": 488,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 99079,
+            "title": "Hindsight AI：开源 AI Agent 长期记忆系统，支持 Docker 自托管",
+            "url": "https://www.ahhhhfs.com/99079/",
+            "date": "2026-12-14",
+            "board": "开发者项目",
+            "week": false
+          },
+          {
+            "id": 98588,
+            "title": "开源堡垒机 Casvisor：统一管理 SSH、RDP、VNC 和 Telnet",
+            "url": "https://www.ahhhhfs.com/98588/",
+            "date": "2026-11-15",
+            "board": "开发者项目",
+            "week": false
+          },
+          {
+            "id": 98363,
+            "title": "Text-to-CAD：AI 生成 CAD 模型，可改尺寸并导出 STEP/STL",
+            "url": "https://www.ahhhhfs.com/98363/",
+            "date": "2026-11-04",
+            "board": "开发者项目",
+            "week": false
+          },
+          {
+            "id": 98338,
+            "title": "OmniDiff：代码、PDF、图片和压缩包都能比的文件对比工具",
+            "url": "https://www.ahhhhfs.com/98338/",
+            "date": "2026-11-03",
+            "board": "开发者项目",
+            "week": false
+          },
+          {
+            "id": 98317,
+            "title": "Google Flights MCP：Fli 让 Claude、CLI 和 Python 都能查航班",
+            "url": "https://www.ahhhhfs.com/98317/",
+            "date": "2026-10-31",
+            "board": "开发者项目",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "name": "教程指南",
+        "total": 105,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 5460,
+            "title": "M3U8播放器怎么用？M3U/M3U8 文件和链接打开教程",
+            "url": "https://www.ahhhhfs.com/5460/",
+            "date": "2026-10-18",
+            "board": "教程指南",
+            "week": false
+          },
+          {
+            "id": 84038,
+            "title": "Notion Website Builder：7 款 Notion 建站工具对比，快速把 Notion 变成网站",
+            "url": "https://www.ahhhhfs.com/84038/",
+            "date": "2026-10-08",
+            "board": "教程指南",
+            "week": false
+          },
+          {
+            "id": 47567,
+            "title": "New Grad Jobs：美国 New Grad 与 Entry-Level 求职指南",
+            "url": "https://www.ahhhhfs.com/47567/",
+            "date": "2026-10-04",
+            "board": "教程指南",
+            "week": false
+          },
+          {
+            "id": 82086,
+            "title": "Apple 欧盟 App Store 新规：CTF 取消，5% CTC 与佣金怎么算？",
+            "url": "https://www.ahhhhfs.com/82086/",
+            "date": "2026-08-19",
+            "board": "教程指南",
+            "week": false
+          },
+          {
+            "id": 81587,
+            "title": "DMIT VPS 关闭 IPv6 教程：排查 AI 服务访问异常",
+            "url": "https://www.ahhhhfs.com/81587/",
+            "date": "2026-07-17",
+            "board": "教程指南",
+            "week": false
+          }
+        ]
+      }
+    ],
+    "count": 22,
+    "weekCount": 2
   },
   "errors": []
 }
