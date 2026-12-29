@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:16:14.297Z",
+  "generatedAt": "2026-12-29T08:13:25.301Z",
   "weekStart": "2026-12-22",
   "source": "tech-picks-feed",
   "github": [
@@ -8,44 +8,44 @@
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 11017,
-      "forks": 1195,
+      "stars": 11172,
+      "forks": 1215,
       "lang": "Rust",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
-      "descZh": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+      "descZh": "一款适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器，使用 Rust 编写"
     },
     {
       "rank": 2,
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 7824,
-      "forks": 1211,
+      "stars": 7876,
+      "forks": 1224,
       "lang": "Go",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
-      "descZh": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+      "descZh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端"
     },
     {
       "rank": 3,
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
-      "stars": 6170,
-      "forks": 331,
+      "stars": 6268,
+      "forks": 337,
       "lang": "C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
-      "descZh": "A code-first film studio written in Blood"
+      "descZh": "一部用鲜血写成的代码优先电影工作室"
     },
     {
       "rank": 4,
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 4420,
-      "forks": 312,
+      "stars": 4492,
+      "forks": 318,
       "lang": "JavaScript",
       "topics": [
         "automation",
@@ -53,15 +53,15 @@
         "browser"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/168444613?v=4",
-      "descZh": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+      "descZh": "使用 Blood 从头开始编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 都在一个文件中"
     },
     {
       "rank": 5,
       "name": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "stars": 2674,
-      "forks": 286,
+      "stars": 2758,
+      "forks": 290,
       "lang": "JavaScript",
       "topics": [
         "anthropic",
@@ -73,6 +73,18 @@
     },
     {
       "rank": 6,
+      "name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "desc": "FTLC is a C and C++ compiler",
+      "stars": 1964,
+      "forks": 123,
+      "lang": "C++",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
+      "descZh": "FTLC 是一款 C 和 C++ 编译器"
+    },
+    {
+      "rank": 7,
       "name": "canaone-ca/canada-one",
       "url": "https://github.com/canaone-ca/canada-one",
       "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
@@ -85,27 +97,15 @@
         "city-guide"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/373104254?v=4",
-      "descZh": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
-    },
-    {
-      "rank": 7,
-      "name": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "desc": "FTLC is a C and C++ compiler",
-      "stars": 1956,
-      "forks": 123,
-      "lang": "C++",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
-      "descZh": "FTLC is a C and C++ compiler"
+      "descZh": "探索适用于加拿大生活的九款迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。"
     },
     {
       "rank": 8,
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 1837,
-      "forks": 130,
+      "stars": 1887,
+      "forks": 133,
       "lang": "C++",
       "topics": [
         "android",
@@ -113,15 +113,15 @@
         "compatibility-layer"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/1665109?v=4",
-      "descZh": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+      "descZh": "在 Android 上运行 Windows 程序，无需虚拟机：ARM64 原生运行，x64 和 32 位 x86 使用 Windows 自带的转换器。用户模式 NT 内核。"
     },
     {
       "rank": 9,
       "name": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "stars": 1542,
-      "forks": 275,
+      "stars": 1560,
+      "forks": 282,
       "lang": "Swift",
       "topics": [
         "cat",
@@ -129,26 +129,26 @@
         "macos"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/50971180?v=4",
-      "descZh": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+      "descZh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。"
     },
     {
       "rank": 10,
       "name": "cihataykas/talktofit-3d-exercises",
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "stars": 1498,
-      "forks": 258,
+      "stars": 1506,
+      "forks": 259,
       "lang": "Python",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/5991381?v=4",
-      "descZh": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
+      "descZh": "680个3D练习，涉及男性和女性身体，提供网页版、iPhone版和Android版播放器。"
     },
     {
       "rank": 11,
       "name": "adaptyteam/paywall-expert",
       "url": "https://github.com/adaptyteam/paywall-expert",
       "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "stars": 1263,
+      "stars": 1265,
       "forks": 77,
       "lang": "Python",
       "topics": [
@@ -157,14 +157,14 @@
         "paywall"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/54936237?v=4",
-      "descZh": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+      "descZh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并附带资金支持。"
     },
     {
       "rank": 12,
       "name": "khang99kl/ai-pentest",
       "url": "https://github.com/khang99kl/ai-pentest",
       "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-      "stars": 1246,
+      "stars": 1247,
       "forks": 17,
       "lang": "Python",
       "topics": [
@@ -180,8 +180,8 @@
       "name": "imetn/homelab-os",
       "url": "https://github.com/imetn/homelab-os",
       "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-      "stars": 1156,
-      "forks": 117,
+      "stars": 1165,
+      "forks": 118,
       "lang": "Go",
       "topics": [
         "homelab",
@@ -196,20 +196,20 @@
       "name": "Symbolia-Assurance/hybrid-cls-v2",
       "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "stars": 1119,
+      "stars": 1120,
       "forks": 108,
       "lang": "Python",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/336356087?v=4",
-      "descZh": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+      "descZh": "高效的 KV 缓存和快速权重预填充，适用于编码和语言"
     },
     {
       "rank": 15,
       "name": "Revealer-team/Terminus",
       "url": "https://github.com/Revealer-team/Terminus",
       "desc": "暂无项目简介",
-      "stars": 1085,
-      "forks": 378,
+      "stars": 1093,
+      "forks": 379,
       "lang": "Objective-C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/368969472?v=4",
@@ -220,8 +220,8 @@
       "name": "erfanzar/inferrax",
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": 1066,
-      "forks": 84,
+      "stars": 1075,
+      "forks": 85,
       "lang": "Rust",
       "topics": [
         "anthropic-api",
@@ -229,7 +229,7 @@
         "inference"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/59269023?v=4",
-      "descZh": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
+      "descZh": "适用于 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理和Serving引擎——在约 23 GiB 的内存中运行 95B MoE 模型"
     },
     {
       "rank": 17,
@@ -243,7 +243,7 @@
         "rob-run-cheat-overlay"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/356539795?v=4",
-      "descZh": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."
+      "descZh": "功能强大、免费的实用工具，旨在提升您在多个平台上畅玩热门游戏的体验。"
     },
     {
       "rank": 18,
@@ -259,15 +259,31 @@
         "lossless-scaling-git-version"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/281707759?v=4",
-      "descZh": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+      "descZh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。"
     },
     {
       "rank": 19,
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "stars": 1029,
+      "forks": 135,
+      "lang": "C",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/79736504?v=4",
+      "descZh": "一个完整的Android模拟器，仅需50 MB的RAM。在 Windows、Linux 和浏览器上，无需虚拟机，即可在一个进程中运行 Android 11 应用。"
+    },
+    {
+      "rank": 20,
       "name": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": 975,
-      "forks": 122,
+      "stars": 989,
+      "forks": 123,
       "lang": "JavaScript",
       "topics": [
         "agents-md",
@@ -275,19 +291,7 @@
         "codex"
       ],
       "avatar": "https://avatars.githubusercontent.com/u/244372327?v=4",
-      "descZh": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions."
-    },
-    {
-      "rank": 20,
-      "name": "justinterviewed/interview-questions",
-      "url": "https://github.com/justinterviewed/interview-questions",
-      "desc": "Real interview questions by company, with report counts and dates",
-      "stars": 970,
-      "forks": 0,
-      "lang": "Python",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/372130309?v=4",
-      "descZh": "Real interview questions by company, with report counts and dates"
+      "descZh": "AI 工厂的开放标准，在您已付费的 AI 方案上运行。在一个终端中连接 Claude Code、Codex、Grok 等：一个 AI 进行构建，另一个 AI 进行审核，而您来做出决策。"
     }
   ],
   "juejin": [
@@ -297,10 +301,10 @@
       "url": "https://juejin.cn/post/7723798138158809097",
       "author": "狂师",
       "category": "代码人生",
-      "view": 2386,
+      "view": 2776,
       "like": 20,
       "collect": 7,
-      "hot": 1314
+      "hot": 1485
     },
     {
       "rank": 2,
@@ -308,10 +312,10 @@
       "url": "https://juejin.cn/post/7723487755476549672",
       "author": "去伪存真",
       "category": "前端",
-      "view": 1050,
-      "like": 13,
-      "collect": 18,
-      "hot": 621
+      "view": 1171,
+      "like": 14,
+      "collect": 19,
+      "hot": 684
     },
     {
       "rank": 3,
@@ -319,10 +323,10 @@
       "url": "https://juejin.cn/post/7723986923181899802",
       "author": "青鸟218",
       "category": "代码人生",
-      "view": 836,
-      "like": 14,
+      "view": 1028,
+      "like": 15,
       "collect": 1,
-      "hot": 531
+      "hot": 639
     },
     {
       "rank": 4,
@@ -330,10 +334,10 @@
       "url": "https://juejin.cn/post/7724197178704986154",
       "author": "苏三说技术",
       "category": "AI 编程",
-      "view": 564,
-      "like": 11,
+      "view": 860,
+      "like": 12,
       "collect": 3,
-      "hot": 360
+      "hot": 513
     },
     {
       "rank": 5,
@@ -341,32 +345,32 @@
       "url": "https://juejin.cn/post/7723573279244894208",
       "author": "恋猫de小郭",
       "category": "客户端",
-      "view": 548,
+      "view": 581,
       "like": 7,
       "collect": 1,
-      "hot": 324
+      "hot": 342
     },
     {
       "rank": 6,
-      "title": "元宝搜索登顶 AA 榜，腾讯摊牌了！",
-      "url": "https://juejin.cn/post/7723569355498176538",
-      "author": "苍何",
-      "category": "人工智能",
-      "view": 454,
-      "like": 5,
-      "collect": 2,
-      "hot": 261
-    },
-    {
-      "rank": 7,
       "title": "AI 写的代码，怎么证明它写对了",
       "url": "https://juejin.cn/post/7723619048782020650",
       "author": "李永宁",
       "category": "AI 编程",
-      "view": 398,
+      "view": 462,
       "like": 6,
-      "collect": 4,
-      "hot": 252
+      "collect": 5,
+      "hot": 306
+    },
+    {
+      "rank": 7,
+      "title": "元宝搜索登顶 AA 榜，腾讯摊牌了！",
+      "url": "https://juejin.cn/post/7723569355498176538",
+      "author": "苍何",
+      "category": "人工智能",
+      "view": 538,
+      "like": 5,
+      "collect": 2,
+      "hot": 297
     },
     {
       "rank": 8,
@@ -374,55 +378,285 @@
       "url": "https://juejin.cn/post/7723550381817561088",
       "author": "元兮",
       "category": "开发工具",
-      "view": 377,
+      "view": 420,
       "like": 8,
       "collect": 1,
-      "hot": 234
+      "hot": 261
     },
     {
       "rank": 9,
-      "title": "AI 都结婚生娃了，怎么你还是单身？",
-      "url": "https://juejin.cn/post/7723180993548812324",
-      "author": "陈大鱼头",
-      "category": "人工智能",
-      "view": 351,
+      "title": "《HelloGitHub》第 129 期",
+      "url": "https://juejin.cn/post/7723550381817610240",
+      "author": "HelloGitHub",
+      "category": "开发工具",
+      "view": 424,
+      "like": 5,
+      "collect": 0,
+      "hot": 234
+    },
+    {
+      "rank": 10,
+      "title": "栗子前端技术周刊第 160 期 - Rstest 1.0、Rollup 5.0、webpack 5.114...",
+      "url": "https://juejin.cn/post/7723619048781463594",
+      "author": "晓得迷路了",
+      "category": "前端",
+      "view": 364,
       "like": 6,
       "collect": 2,
       "hot": 216
     },
     {
-      "rank": 10,
-      "title": "《HelloGitHub》第 129 期",
-      "url": "https://juejin.cn/post/7723550381817610240",
-      "author": "HelloGitHub",
-      "category": "开发工具",
-      "view": 377,
-      "like": 4,
-      "collect": 0,
+      "rank": 11,
+      "title": "大厂裸辞一整年：背着深圳房贷，我一行代码没写过",
+      "url": "https://juejin.cn/post/7724231147341643814",
+      "author": "孟健AI编程",
+      "category": "代码人生",
+      "view": 341,
+      "like": 5,
+      "collect": 1,
       "hot": 198
     },
     {
-      "rank": 11,
-      "title": "栗子前端技术周刊第 160 期 - Rstest 1.0、Rollup 5.0、webpack 5.114...",
-      "url": "https://juejin.cn/post/7723619048781463594",
-      "author": "晓得迷路了",
-      "category": "前端",
-      "view": 325,
-      "like": 5,
-      "collect": 1,
-      "hot": 189
-    },
-    {
       "rank": 12,
-      "title": "Redis 8.8 INCREX 实战：我删了固定窗口 Lua，但 Spring Boot 限流远不止 3 行代码",
-      "url": "https://juejin.cn/post/7723180993548533796",
-      "author": "Rain的Java大神之路",
-      "category": "后端",
-      "view": 305,
-      "like": 4,
-      "collect": 3,
-      "hot": 189
+      "title": "AI写给我的一封信 - 2026",
+      "url": "https://juejin.cn/post/7723916565041283135",
+      "author": "Secret_Ya",
+      "category": "前端",
+      "view": 263,
+      "like": 6,
+      "collect": 1,
+      "hot": 198
     }
   ],
+  "appmiu": {
+    "boards": [
+      {
+        "id": 15,
+        "name": "资源",
+        "total": 1481,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 46615,
+            "title": "青莲采集：苹果CMS V10 免费插件，分类匹配与定时入库",
+            "url": "https://www.appmiu.com/46615.html",
+            "date": "2026-12-12",
+            "board": "资源",
+            "week": false
+          },
+          {
+            "id": 34951,
+            "title": "开源影视神器「MoonTVPlus」：支持视频超分/弹幕系统/外置播放器，二次开发全能聚合客户端",
+            "url": "https://www.appmiu.com/34951.html",
+            "date": "2026-09-15",
+            "board": "资源",
+            "week": false
+          },
+          {
+            "id": 34760,
+            "title": "媒体运营：海外视频营销YouTube油管系列课程，吸引海外优质客户，做油管，赚美元",
+            "url": "https://www.appmiu.com/34760.html",
+            "date": "2026-07-07",
+            "board": "资源",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 3737,
+        "name": "网站",
+        "total": 1296,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 46619,
+            "title": "西瓜影视：在线影视聚合站，多线路搜索与筛选",
+            "url": "https://www.appmiu.com/46619.html",
+            "date": "2026-12-12",
+            "board": "网站",
+            "week": false
+          },
+          {
+            "id": 46604,
+            "title": "好片严选：免费在线影视站，按评分和分类挑片",
+            "url": "https://www.appmiu.com/46604.html",
+            "date": "2026-12-11",
+            "board": "网站",
+            "week": false
+          },
+          {
+            "id": 46571,
+            "title": "找剧AI：影视搜索与更新日历网站",
+            "url": "https://www.appmiu.com/46571.html",
+            "date": "2026-12-01",
+            "board": "网站",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "软件",
+        "total": 1202,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 46600,
+            "title": "MyDouyin：Windows、macOS 十合一视频客户端",
+            "url": "https://www.appmiu.com/46600.html",
+            "date": "2026-12-10",
+            "board": "软件",
+            "week": false
+          },
+          {
+            "id": 46596,
+            "title": "CupO-X：五端影院播放器，海报墙浏览与 4K 硬解",
+            "url": "https://www.appmiu.com/46596.html",
+            "date": "2026-12-07",
+            "board": "软件",
+            "week": false
+          },
+          {
+            "id": 46592,
+            "title": "Stream Tube：多平台 YouTube 客户端与本地观看记录",
+            "url": "https://www.appmiu.com/46592.html",
+            "date": "2026-12-07",
+            "board": "软件",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 3050,
+        "name": "智能AI",
+        "total": 270,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 34135,
+            "title": "DeepSeek V4 即将到来？我们目前所知的信息",
+            "url": "https://www.appmiu.com/34135.html",
+            "date": "2026-02-14",
+            "board": "智能AI",
+            "week": false
+          },
+          {
+            "id": 33213,
+            "title": "KoboldCpp：适用于 GGML 和 GGUF 模型的本地大模型部署运行工具，一个可执行文件包含所有必要文件，直接运行",
+            "url": "https://www.appmiu.com/33213.html",
+            "date": "2025-10-07",
+            "board": "智能AI",
+            "week": false
+          },
+          {
+            "id": 33158,
+            "title": "蛐蛐 (QuQu)：你可以像和朋友聊天一样写作,说的内容被实时、精准地转换成文字。开源免费的 Wispr Flow 替代方案，为中文而生的智能语音工作流",
+            "url": "https://www.appmiu.com/33158.html",
+            "date": "2025-10-05",
+            "board": "智能AI",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 701,
+        "name": "游戏",
+        "total": 164,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 46025,
+            "title": "求生之路2（Left 4 Dead 2）",
+            "url": "https://www.appmiu.com/46025.html",
+            "date": "2026-11-02",
+            "board": "游戏",
+            "week": false
+          },
+          {
+            "id": 45948,
+            "title": "杀戮尖塔2（Slay the Spire 2）",
+            "url": "https://www.appmiu.com/45948.html",
+            "date": "2026-10-31",
+            "board": "游戏",
+            "week": false
+          },
+          {
+            "id": 35174,
+            "title": "nxnative：把自己的 Switch 游戏变成 iPhone、iPad 可侧载的 IPA",
+            "url": "https://www.appmiu.com/35174.html",
+            "date": "2026-10-26",
+            "board": "游戏",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "教程",
+        "total": 104,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 31967,
+            "title": "chrome的扩展无法使用，提示：此扩展程序不再受支持，因此已停用。如何继续启用”旧版”扩展",
+            "url": "https://www.appmiu.com/31967.html",
+            "date": "2025-07-14",
+            "board": "教程",
+            "week": false
+          },
+          {
+            "id": 31907,
+            "title": "国内服务器如何加速访问github项目，修改centos服务器的hosts文件",
+            "url": "https://www.appmiu.com/31907.html",
+            "date": "2025-07-09",
+            "board": "教程",
+            "week": false
+          },
+          {
+            "id": 31298,
+            "title": "ChinaTextbook：收集整理所有小初高、大学PDF教材",
+            "url": "https://www.appmiu.com/31298.html",
+            "date": "2025-05-14",
+            "board": "教程",
+            "week": false
+          }
+        ]
+      },
+      {
+        "id": 369,
+        "name": "电视盒子",
+        "total": 100,
+        "weekCount": 0,
+        "items": [
+          {
+            "id": 46551,
+            "title": "看剧AI：自带追剧日历与全网片单聚合的在线影视站点，还支持安卓，iOS，TV客户端",
+            "url": "https://www.appmiu.com/46551.html",
+            "date": "2026-11-29",
+            "board": "电视盒子",
+            "week": false
+          },
+          {
+            "id": 45697,
+            "title": "iPTV：在 NAS 上管理 800+ 直播频道，可视化编排与多端订阅",
+            "url": "https://www.appmiu.com/45697.html",
+            "date": "2026-10-30",
+            "board": "电视盒子",
+            "week": false
+          },
+          {
+            "id": 35079,
+            "title": "SU音乐TV：面向电视和盒子的音乐播放器，免登录听热歌与经典老歌",
+            "url": "https://www.appmiu.com/35079.html",
+            "date": "2026-10-06",
+            "board": "电视盒子",
+            "week": false
+          }
+        ]
+      }
+    ],
+    "count": 21,
+    "weekCount": 0
+  },
   "errors": []
 }
