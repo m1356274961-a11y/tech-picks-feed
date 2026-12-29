@@ -8,12 +8,135 @@ const DAYS = 7;
 const GITHUB_TOP_N = 20;
 const GITHUB_FETCH_N = 30;
 const JUEJIN_TOP_N = 12;
-// 过滤明显不适合放进工作台的刷榜仓库
+// 过滤明显不适合放进榜单的刷榜仓库
 const GITHUB_BLOCKLIST = /\bnsfw\b|18\+|porn|adult content|casino|gambling|onlyfan/i;
 const OUT = new URL('../data/latest.json', import.meta.url);
+const ZH_CACHE = new URL('../data/zh-cache.json', import.meta.url);
+const HAS_CJK = /[\u3400-\u4dbf\u4e00-\u9fff]/;
+const NO_DESC = '暂无项目简介';
 
 function isoDate(d) {
   return d.toISOString().slice(0, 10);
+}
+
+// ---------- 英文简介翻成中文（微软翻译为主，MyMemory 兜底，结果落缓存避免重复调用） ----------
+
+function decodeEntities(s) {
+  return String(s)
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ');
+}
+
+function loadZhCache() {
+  try {
+    return JSON.parse(readFileSync(ZH_CACHE, 'utf8')) || {};
+  } catch {
+    return {};
+  }
+}
+
+function saveZhCache(cache, rows) {
+  let data = cache;
+  if (Object.keys(cache).length > 1200) {
+    // 缓存过大时只保留当前榜单用到的条目
+    data = {};
+    for (const r of rows) if (r.desc && cache[r.desc]) data[r.desc] = cache[r.desc];
+  }
+  mkdirSync(new URL('../data/', import.meta.url), { recursive: true });
+  writeFileSync(ZH_CACHE, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
+}
+
+async function msTranslateBatch(texts) {
+  const auth = await fetch('https://edge.microsoft.com/translate/auth', {
+    headers: { 'User-Agent': UA },
+  });
+  if (!auth.ok) throw new Error(`auth ${auth.status}`);
+  const token = (await auth.text()).trim();
+  if (!token) throw new Error('auth 返回空');
+  const res = await fetch(
+    'https://api-edge.cognitive.microsofttranslator.com/translate?api-version=3.0&from=en&to=zh-Hans',
+    {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        authorization: `Bearer ${token}`,
+        'User-Agent': UA,
+      },
+      body: JSON.stringify(texts.map((t) => ({ Text: t }))),
+    },
+  );
+  if (!res.ok) throw new Error(`translate ${res.status}`);
+  const json = await res.json();
+  if (!Array.isArray(json) || json.length !== texts.length) throw new Error('translate 返回条数不符');
+  return json.map((item) => (item?.translations?.[0]?.text || '').trim());
+}
+
+async function myMemoryTranslate(text) {
+  const q = text.length > 480 ? text.slice(0, 480) : text;
+  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=en|zh-CN`;
+  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`mymemory ${res.status}`);
+  const json = await res.json();
+  const raw = json?.responseData?.translatedText;
+  if (!raw || /MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(raw)) throw new Error('mymemory 无有效译文');
+  const zh = decodeEntities(raw).trim();
+  if (!HAS_CJK.test(zh)) throw new Error('mymemory 译文不含中文');
+  return zh;
+}
+
+async function attachChineseDesc(rows) {
+  const cache = loadZhCache();
+  const todo = [];
+
+  for (const r of rows) {
+    const text = (r.desc || '').trim();
+    if (!text || text === NO_DESC || HAS_CJK.test(text)) {
+      r.descZh = text || NO_DESC;
+      continue;
+    }
+    if (cache[text]) {
+      r.descZh = cache[text];
+      continue;
+    }
+    todo.push(r);
+  }
+
+  if (todo.length) {
+    let done = false;
+    try {
+      const zh = await msTranslateBatch(todo.map((r) => r.desc));
+      todo.forEach((r, i) => {
+        if (zh[i] && HAS_CJK.test(zh[i])) {
+          r.descZh = zh[i];
+          cache[r.desc] = zh[i];
+        }
+      });
+      done = todo.every((r) => r.descZh);
+      if (!done) console.warn('微软翻译部分缺失，剩余条目改用兜底接口');
+    } catch (e) {
+      console.warn(`微软翻译不可用：${e.message}，改用兜底接口`);
+    }
+    if (!done) {
+      for (const r of todo) {
+        if (r.descZh) continue;
+        try {
+          const zh = await myMemoryTranslate(r.desc);
+          r.descZh = zh;
+          cache[r.desc] = zh;
+        } catch (e) {
+          r.descZh = r.desc; // 实在翻不了就显示原文
+        }
+      }
+    }
+  }
+
+  for (const r of rows) if (!r.descZh) r.descZh = r.desc || NO_DESC;
+  saveZhCache(cache, rows);
+  return rows;
 }
 
 async function fetchGithub() {
@@ -33,7 +156,7 @@ async function fetchGithub() {
       rank: rows.length + 1,
       name: repo.full_name,
       url: repo.html_url,
-      desc: desc || '暂无项目简介',
+      desc: desc || NO_DESC,
       stars: repo.stargazers_count,
       forks: repo.forks_count,
       lang: repo.language || '未标注',
@@ -124,8 +247,16 @@ async function main() {
     fetchCategories().then(fetchJuejin),
   ]);
 
-  if (github.status === 'fulfilled') result.github = github.value;
-  else result.errors.push(`GitHub：${github.reason?.message || github.reason}`);
+  if (github.status === 'fulfilled') {
+    try {
+      result.github = await attachChineseDesc(github.value);
+    } catch (e) {
+      result.github = github.value;
+      result.errors.push(`简介翻译：${e?.message || e}`);
+    }
+  } else {
+    result.errors.push(`GitHub：${github.reason?.message || github.reason}`);
+  }
 
   if (juejin.status === 'fulfilled') result.juejin = juejin.value;
   else result.errors.push(`掘金：${juejin.reason?.message || juejin.reason}`);
