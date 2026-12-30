@@ -17,5 +17,6 @@
   "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.": "AI 工厂的开放标准，在您已付费的 AI 方案上运行。在一个终端中连接 Claude Code、Codex、Grok 等：一个 AI 进行构建，另一个 AI 进行审核，而您来做出决策。",
   "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.": "GFlow for AI Agents — 这是一个免费的开源Windows工作室，让Claude、ChatGPT、Cursor或任何MCP/REST代理使用您自己的Google Flow账户创建图像和视频。",
   "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root": "HarmonyOS 作为 arm64 Android 手机上的普通应用：无虚拟机，无需 Root",
-  "An anime character built from code in Clay Engine": "使用 Clay Engine 中的代码构建的动漫角色"
+  "An anime character built from code in Clay Engine": "使用 Clay Engine 中的代码构建的动漫角色",
+  "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task": "使用 Rust 构建的超快计算机使用代理。在它工作时说话。在任务进行中改变主意"
 }
