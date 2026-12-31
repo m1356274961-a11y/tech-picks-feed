@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:14:15.547Z",
+  "generatedAt": "2026-12-31T22:34:57.823Z",
   "weekStart": "2026-12-24",
   "source": "tech-picks-feed",
   "github": [
@@ -8,8 +8,8 @@
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 14035,
-      "forks": 1511,
+      "stars": 14206,
+      "forks": 1529,
       "lang": "Rust",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
@@ -20,8 +20,8 @@
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 8444,
-      "forks": 1369,
+      "stars": 8470,
+      "forks": 1373,
       "lang": "Go",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
@@ -32,8 +32,8 @@
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
-      "stars": 8241,
-      "forks": 503,
+      "stars": 8460,
+      "forks": 520,
       "lang": "C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
@@ -44,8 +44,8 @@
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5797,
-      "forks": 459,
+      "stars": 5892,
+      "forks": 473,
       "lang": "JavaScript",
       "topics": [
         "automation",
@@ -60,8 +60,8 @@
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 4227,
-      "forks": 468,
+      "stars": 4340,
+      "forks": 474,
       "lang": "Rust",
       "topics": [
         "adb",
@@ -76,8 +76,8 @@
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 4060,
-      "forks": 279,
+      "stars": 4269,
+      "forks": 304,
       "lang": "C++",
       "topics": [
         "android",
@@ -92,8 +92,8 @@
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": 3563,
-      "forks": 219,
+      "stars": 3769,
+      "forks": 224,
       "lang": "Python",
       "topics": [
         "2d-graphics",
@@ -108,8 +108,8 @@
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 3164,
-      "forks": 296,
+      "stars": 3238,
+      "forks": 303,
       "lang": "Kotlin",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
@@ -120,8 +120,8 @@
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
       "desc": "暂无项目简介",
-      "stars": 2833,
-      "forks": 586,
+      "stars": 2947,
+      "forks": 612,
       "lang": "Lean",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/375011991?v=4",
@@ -132,8 +132,8 @@
       "name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
       "desc": "FTLC is a C and C++ compiler",
-      "stars": 2238,
-      "forks": 153,
+      "stars": 2260,
+      "forks": 154,
       "lang": "C++",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
@@ -144,7 +144,7 @@
       "name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "stars": 2152,
+      "stars": 2157,
       "forks": 65,
       "lang": "TypeScript",
       "topics": [
@@ -176,7 +176,7 @@
       "name": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "stars": 1813,
+      "stars": 1827,
       "forks": 325,
       "lang": "Swift",
       "topics": [
@@ -192,8 +192,8 @@
       "name": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": 1458,
-      "forks": 195,
+      "stars": 1499,
+      "forks": 198,
       "lang": "JavaScript",
       "topics": [
         "agents-md",
@@ -208,8 +208,8 @@
       "name": "AliSharjeell/BUADive",
       "url": "https://github.com/AliSharjeell/BUADive",
       "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "stars": 1404,
-      "forks": 221,
+      "stars": 1438,
+      "forks": 227,
       "lang": "Rust",
       "topics": [
         "ai-agent",
@@ -224,8 +224,8 @@
       "name": "andrewtdiz/anime-pilot",
       "url": "https://github.com/andrewtdiz/anime-pilot",
       "desc": "An anime character built from code in Clay Engine",
-      "stars": 1335,
-      "forks": 146,
+      "stars": 1357,
+      "forks": 153,
       "lang": "TypeScript",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/59515127?v=4",
@@ -233,10 +233,38 @@
     },
     {
       "rank": 17,
+      "name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "stars": 1289,
+      "forks": 170,
+      "lang": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/62880703?v=4",
+      "descZh": "针对 AI 攻击代理的无限蜜罐迷宫"
+    },
+    {
+      "rank": 18,
+      "name": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid",
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "stars": 1286,
+      "forks": 77,
+      "lang": "C++",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/5637479?v=4",
+      "descZh": "在 Android 上原生运行未修改的 Windows 10 Mobile (ARM64)，就在一个普通的应用程序中。无需Root，无需虚拟机。"
+    },
+    {
+      "rank": 19,
       "name": "adaptyteam/paywall-expert",
       "url": "https://github.com/adaptyteam/paywall-expert",
       "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "stars": 1283,
+      "stars": 1285,
       "forks": 77,
       "lang": "Python",
       "topics": [
@@ -248,44 +276,16 @@
       "descZh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并附带资金支持。"
     },
     {
-      "rank": 18,
-      "name": "WindySha/WinDroid",
-      "url": "https://github.com/WindySha/WinDroid",
-      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "stars": 1238,
-      "forks": 75,
-      "lang": "C++",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/5637479?v=4",
-      "descZh": "在 Android 上原生运行未修改的 Windows 10 Mobile (ARM64)，就在一个普通的应用程序中。无需Root，无需虚拟机。"
-    },
-    {
-      "rank": 19,
-      "name": "EddizEge/nobody",
-      "url": "https://github.com/EddizEge/nobody",
-      "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-      "stars": 1228,
-      "forks": 206,
-      "lang": "TypeScript",
-      "topics": [
-        "claude",
-        "creative-coding",
-        "digital-human"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/300900304?v=4",
-      "descZh": "一个不存在的人，在您的浏览器中实时绘制。捏他的脸颊，泼他一身水，让他下雪，或者把他从8岁拖到90岁。TypeScript、WebGPU 和 Web Audio：没有图像文件，没有 3D 扫描。"
-    },
-    {
       "rank": 20,
-      "name": "Revealer-team/Terminus",
-      "url": "https://github.com/Revealer-team/Terminus",
-      "desc": "暂无项目简介",
-      "stars": 1206,
-      "forks": 395,
-      "lang": "Objective-C",
+      "name": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "stars": 1271,
+      "forks": 115,
+      "lang": "Python",
       "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/368969472?v=4",
-      "descZh": "暂无项目简介"
+      "avatar": "https://avatars.githubusercontent.com/u/277387282?v=4",
+      "descZh": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
     }
   ],
   "juejin": [
@@ -295,10 +295,10 @@
       "url": "https://juejin.cn/post/7724237695069519923",
       "author": "大数据技术派",
       "category": "代码人生",
-      "view": 1082,
+      "view": 1116,
       "like": 12,
       "collect": 8,
-      "hot": 639
+      "hot": 648
     },
     {
       "rank": 2,
@@ -306,10 +306,10 @@
       "url": "https://juejin.cn/post/7724533532148727851",
       "author": "jerrywus",
       "category": "AI 编程",
-      "view": 921,
+      "view": 963,
       "like": 7,
       "collect": 8,
-      "hot": 594
+      "hot": 612
     },
     {
       "rank": 3,
@@ -317,10 +317,10 @@
       "url": "https://juejin.cn/post/7724631263613108251",
       "author": "恋猫de小郭",
       "category": "客户端",
-      "view": 952,
+      "view": 989,
       "like": 11,
       "collect": 5,
-      "hot": 522
+      "hot": 540
     },
     {
       "rank": 4,
@@ -328,10 +328,10 @@
       "url": "https://juejin.cn/post/7724237695069683763",
       "author": "恋猫de小郭",
       "category": "客户端",
-      "view": 923,
+      "view": 944,
       "like": 10,
       "collect": 4,
-      "hot": 522
+      "hot": 531
     },
     {
       "rank": 5,
@@ -339,10 +339,10 @@
       "url": "https://juejin.cn/post/7724560484246618112",
       "author": "XiaoLei_Liu",
       "category": "开发工具",
-      "view": 717,
+      "view": 745,
       "like": 7,
       "collect": 7,
-      "hot": 414
+      "hot": 432
     },
     {
       "rank": 6,
@@ -350,10 +350,10 @@
       "url": "https://juejin.cn/post/7724495753477816346",
       "author": "沉默王二",
       "category": "人工智能",
-      "view": 711,
+      "view": 752,
       "like": 6,
       "collect": 11,
-      "hot": 396
+      "hot": 414
     },
     {
       "rank": 7,
@@ -361,10 +361,10 @@
       "url": "https://juejin.cn/post/7725063359649349667",
       "author": "沙蒿同学",
       "category": "代码人生",
-      "view": 567,
+      "view": 625,
       "like": 5,
       "collect": 1,
-      "hot": 360
+      "hot": 387
     },
     {
       "rank": 8,
@@ -372,10 +372,10 @@
       "url": "https://juejin.cn/post/7724356810828562468",
       "author": "小鹿小陆",
       "category": "前端",
-      "view": 558,
+      "view": 582,
       "like": 6,
       "collect": 6,
-      "hot": 351
+      "hot": 369
     },
     {
       "rank": 9,
@@ -383,10 +383,10 @@
       "url": "https://juejin.cn/post/7724248634124517395",
       "author": "Rain的Java大神之路",
       "category": "后端",
-      "view": 511,
+      "view": 532,
       "like": 6,
       "collect": 11,
-      "hot": 306
+      "hot": 315
     },
     {
       "rank": 10,
@@ -394,10 +394,10 @@
       "url": "https://juejin.cn/post/7724707568652271626",
       "author": "ssshooter",
       "category": "前端",
-      "view": 356,
+      "view": 378,
       "like": 7,
       "collect": 3,
-      "hot": 279
+      "hot": 288
     },
     {
       "rank": 11,
@@ -405,10 +405,10 @@
       "url": "https://juejin.cn/post/7724279349838741519",
       "author": "喵个咪",
       "category": "人工智能",
-      "view": 444,
+      "view": 473,
       "like": 4,
-      "collect": 5,
-      "hot": 270
+      "collect": 6,
+      "hot": 279
     },
     {
       "rank": 12,
@@ -416,10 +416,10 @@
       "url": "https://juejin.cn/post/7724614148995022899",
       "author": "cxuanAI",
       "category": "人工智能",
-      "view": 485,
+      "view": 514,
       "like": 3,
       "collect": 2,
-      "hot": 261
+      "hot": 270
     }
   ],
   "appmiu": {
