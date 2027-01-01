@@ -26,5 +26,6 @@
   "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task": "一款用 Rust 构建的超快计算机使用代理。在它工作时说话。在任务进行中改变主意",
   "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.": "一款浏览器中的设计工具。在一个画布上进行布局、照片编辑、实时着色器和代码操作，适用于人类和智能体。免费使用，无需注册账号。",
   "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.": "一款原生键盘启动器，适用于 macOS、Windows 和 Linux，使用 Blood 编写。",
-  "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.": "适用于每种语言的防错误和人性化技能：英语和印尼语，以及测试版普通话、日语、韩语和法语。检测机器生成的习惯，保留事实和语气。无需前沿模型。"
+  "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.": "适用于每种语言的防错误和人性化技能：英语和印尼语，以及测试版普通话、日语、韩语和法语。检测机器生成的习惯，保留事实和语气。无需前沿模型。",
+  "a random injection tool for sb and apps": "用于沙盒和应用程序的随机注入工具"
 }
