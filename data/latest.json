@@ -1,51 +1,27 @@
 {
-  "generatedAt": "2026-12-31T22:34:57.823Z",
-  "weekStart": "2026-12-24",
+  "generatedAt": "2027-01-01T03:42:04.121Z",
+  "weekStart": "2026-12-25",
   "source": "tech-picks-feed",
   "github": [
     {
       "rank": 1,
-      "name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 14206,
-      "forks": 1529,
-      "lang": "Rust",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
-      "descZh": "一款适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器，使用 Rust 编写"
-    },
-    {
-      "rank": 2,
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 8470,
-      "forks": 1373,
-      "lang": "Go",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
-      "descZh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端"
-    },
-    {
-      "rank": 3,
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
-      "stars": 8460,
-      "forks": 520,
+      "stars": 8537,
+      "forks": 528,
       "lang": "C",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
       "descZh": "一部用鲜血写成的代码优先电影工作室"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5892,
-      "forks": 473,
+      "stars": 5954,
+      "forks": 484,
       "lang": "JavaScript",
       "topics": [
         "automation",
@@ -56,12 +32,12 @@
       "descZh": "使用 Blood 从头开始编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 都在一个文件中"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 4340,
-      "forks": 474,
+      "stars": 4497,
+      "forks": 484,
       "lang": "Rust",
       "topics": [
         "adb",
@@ -72,12 +48,12 @@
       "descZh": "一个完整的Android模拟器，仅需50 MB的RAM。在 Windows、Linux 和浏览器上，无需虚拟机，即可在一个进程中运行 Android 11 应用。"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 4269,
-      "forks": 304,
+      "stars": 4457,
+      "forks": 322,
       "lang": "C++",
       "topics": [
         "android",
@@ -88,12 +64,12 @@
       "descZh": "在 Android 上运行 Windows 程序，无需虚拟机：ARM64 原生运行，x64 和 32 位 x86 使用 Windows 自带的转换器。用户模式 NT 内核。"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": 3769,
-      "forks": 224,
+      "stars": 4056,
+      "forks": 234,
       "lang": "Python",
       "topics": [
         "2d-graphics",
@@ -104,48 +80,48 @@
       "descZh": "像素艺术，问题已解决。采用动态光照。适用于任何游戏引擎的 AI 代理技能和 Python 工具包，在 Godot 中提供实时 3D 光照和天气。"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 3238,
-      "forks": 303,
+      "stars": 3319,
+      "forks": 309,
       "lang": "Kotlin",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
       "descZh": "HarmonyOS 作为 arm64 Android 手机上的普通应用：无虚拟机，无需 Root"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
       "desc": "暂无项目简介",
-      "stars": 2947,
-      "forks": 612,
+      "stars": 3004,
+      "forks": 622,
       "lang": "Lean",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/375011991?v=4",
       "descZh": "暂无项目简介"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
       "desc": "FTLC is a C and C++ compiler",
-      "stars": 2260,
-      "forks": 154,
+      "stars": 2269,
+      "forks": 159,
       "lang": "C++",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
       "descZh": "FTLC 是一款 C 和 C++ 编译器"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "stars": 2157,
-      "forks": 65,
+      "stars": 2159,
+      "forks": 66,
       "lang": "TypeScript",
       "topics": [
         "ai-agents",
@@ -156,28 +132,12 @@
       "descZh": "GFlow for AI Agents — 这是一个免费的开源Windows工作室，让Claude、ChatGPT、Cursor或任何MCP/REST代理使用您自己的Google Flow账户创建图像和视频。"
     },
     {
-      "rank": 12,
-      "name": "canaone-ca/canada-one",
-      "url": "https://github.com/canaone-ca/canada-one",
-      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-      "stars": 1954,
-      "forks": 6,
-      "lang": "JavaScript",
-      "topics": [
-        "accessibility",
-        "canada",
-        "city-guide"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/373104254?v=4",
-      "descZh": "探索适用于加拿大生活的九款迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "name": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "stars": 1827,
-      "forks": 325,
+      "stars": 1836,
+      "forks": 327,
       "lang": "Swift",
       "topics": [
         "cat",
@@ -188,28 +148,24 @@
       "descZh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。"
     },
     {
-      "rank": 14,
-      "name": "AgentlyLabs/OpenFactory",
-      "url": "https://github.com/AgentlyLabs/OpenFactory",
-      "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": 1499,
-      "forks": 198,
-      "lang": "JavaScript",
-      "topics": [
-        "agents-md",
-        "claude-code",
-        "codex"
-      ],
-      "avatar": "https://avatars.githubusercontent.com/u/244372327?v=4",
-      "descZh": "AI 工厂的开放标准，在您已付费的 AI 方案上运行。在一个终端中连接 Claude Code、Codex、Grok 等：一个 AI 进行构建，另一个 AI 进行审核，而您来做出决策。"
+      "rank": 11,
+      "name": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "stars": 1541,
+      "forks": 146,
+      "lang": "Python",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/277387282?v=4",
+      "descZh": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "name": "AliSharjeell/BUADive",
       "url": "https://github.com/AliSharjeell/BUADive",
       "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "stars": 1438,
-      "forks": 227,
+      "stars": 1458,
+      "forks": 229,
       "lang": "Rust",
       "topics": [
         "ai-agent",
@@ -220,24 +176,12 @@
       "descZh": "使用 Rust 构建的超快计算机使用代理。在它工作时说话。在任务进行中改变主意"
     },
     {
-      "rank": 16,
-      "name": "andrewtdiz/anime-pilot",
-      "url": "https://github.com/andrewtdiz/anime-pilot",
-      "desc": "An anime character built from code in Clay Engine",
-      "stars": 1357,
-      "forks": 153,
-      "lang": "TypeScript",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/59515127?v=4",
-      "descZh": "使用 Clay Engine 中的代码构建的动漫角色"
-    },
-    {
-      "rank": 17,
+      "rank": 13,
       "name": "colombo-77/Trapman",
       "url": "https://github.com/colombo-77/Trapman",
       "desc": "Endless honeypot maze for AI attack agents",
-      "stars": 1289,
-      "forks": 170,
+      "stars": 1420,
+      "forks": 189,
       "lang": "JavaScript",
       "topics": [
         "ai-agents",
@@ -248,178 +192,234 @@
       "descZh": "针对 AI 攻击代理的无限蜜罐迷宫"
     },
     {
-      "rank": 18,
+      "rank": 14,
+      "name": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "desc": "An anime character built from code in Clay Engine",
+      "stars": 1371,
+      "forks": 153,
+      "lang": "TypeScript",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/59515127?v=4",
+      "descZh": "使用 Clay Engine 中的代码构建的动漫角色"
+    },
+    {
+      "rank": 15,
       "name": "WindySha/WinDroid",
       "url": "https://github.com/WindySha/WinDroid",
       "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "stars": 1286,
-      "forks": 77,
+      "stars": 1328,
+      "forks": 78,
       "lang": "C++",
       "topics": [],
       "avatar": "https://avatars.githubusercontent.com/u/5637479?v=4",
       "descZh": "在 Android 上原生运行未修改的 Windows 10 Mobile (ARM64)，就在一个普通的应用程序中。无需Root，无需虚拟机。"
     },
     {
-      "rank": 19,
-      "name": "adaptyteam/paywall-expert",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "stars": 1285,
-      "forks": 77,
-      "lang": "Python",
+      "rank": 16,
+      "name": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "stars": 1254,
+      "forks": 211,
+      "lang": "TypeScript",
       "topics": [
-        "claude-code",
-        "claude-skills",
-        "paywall"
+        "claude",
+        "creative-coding",
+        "digital-human"
       ],
-      "avatar": "https://avatars.githubusercontent.com/u/54936237?v=4",
-      "descZh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并附带资金支持。"
+      "avatar": "https://avatars.githubusercontent.com/u/300900304?v=4",
+      "descZh": "一个不存在的人，在您的浏览器中实时绘制。捏他的脸颊，泼他一身水，让他下雪，或者把他从8岁拖到90岁。TypeScript、WebGPU 和 Web Audio：没有图像文件，没有 3D 扫描。"
+    },
+    {
+      "rank": 17,
+      "name": "Revealer-team/Terminus",
+      "url": "https://github.com/Revealer-team/Terminus",
+      "desc": "暂无项目简介",
+      "stars": 1216,
+      "forks": 400,
+      "lang": "Objective-C",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/368969472?v=4",
+      "descZh": "暂无项目简介"
+    },
+    {
+      "rank": 18,
+      "name": "farrashaykar/not-just-x",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "desc": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "stars": 1175,
+      "forks": 199,
+      "lang": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/278965131?v=4",
+      "descZh": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required."
+    },
+    {
+      "rank": 19,
+      "name": "kklemon/gpucc",
+      "url": "https://github.com/kklemon/gpucc",
+      "desc": "An experimental fully GPU-based C compiler",
+      "stars": 1157,
+      "forks": 87,
+      "lang": "Cuda",
+      "topics": [],
+      "avatar": "https://avatars.githubusercontent.com/u/1430243?v=4",
+      "descZh": "An experimental fully GPU-based C compiler"
     },
     {
       "rank": 20,
-      "name": "mino-minomushi/NatuPy",
-      "url": "https://github.com/mino-minomushi/NatuPy",
-      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "stars": 1271,
-      "forks": 115,
-      "lang": "Python",
-      "topics": [],
-      "avatar": "https://avatars.githubusercontent.com/u/277387282?v=4",
-      "descZh": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+      "name": "Spynovastaple/Lossless-Scaling-Desktop",
+      "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "stars": 1156,
+      "forks": 0,
+      "lang": "HTML",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version"
+      ],
+      "avatar": "https://avatars.githubusercontent.com/u/281708560?v=4",
+      "descZh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。"
     }
   ],
   "juejin": [
     {
       "rank": 1,
-      "title": "一个9年程序员的2026年终总结",
-      "url": "https://juejin.cn/post/7724237695069519923",
-      "author": "大数据技术派",
-      "category": "代码人生",
-      "view": 1116,
-      "like": 12,
+      "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了",
+      "url": "https://juejin.cn/post/7724533532148727851",
+      "author": "jerrywus",
+      "category": "AI 编程",
+      "view": 1021,
+      "like": 8,
       "collect": 8,
       "hot": 648
     },
     {
       "rank": 2,
-      "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了",
-      "url": "https://juejin.cn/post/7724533532148727851",
-      "author": "jerrywus",
-      "category": "AI 编程",
-      "view": 963,
-      "like": 7,
-      "collect": 8,
-      "hot": 612
-    },
-    {
-      "rank": 3,
       "title": "Android 18 要改 GC 了，又要整大活了",
       "url": "https://juejin.cn/post/7724631263613108251",
       "author": "恋猫de小郭",
       "category": "客户端",
-      "view": 989,
-      "like": 11,
+      "view": 1029,
+      "like": 12,
       "collect": 5,
-      "hot": 540
+      "hot": 567
     },
     {
-      "rank": 4,
-      "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
-      "url": "https://juejin.cn/post/7724237695069683763",
-      "author": "恋猫de小郭",
-      "category": "客户端",
-      "view": 944,
-      "like": 10,
-      "collect": 4,
-      "hot": 531
-    },
-    {
-      "rank": 5,
-      "title": "AI 时代的 Mac，为什么一定要选 64G 以上？",
-      "url": "https://juejin.cn/post/7724560484246618112",
-      "author": "XiaoLei_Liu",
-      "category": "开发工具",
-      "view": 745,
-      "like": 7,
-      "collect": 7,
-      "hot": 432
-    },
-    {
-      "rank": 6,
-      "title": "用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）",
-      "url": "https://juejin.cn/post/7724495753477816346",
-      "author": "沉默王二",
-      "category": "人工智能",
-      "view": 752,
-      "like": 6,
-      "collect": 11,
-      "hot": 414
-    },
-    {
-      "rank": 7,
+      "rank": 3,
       "title": "外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多",
       "url": "https://juejin.cn/post/7725063359649349667",
       "author": "沙蒿同学",
       "category": "代码人生",
-      "view": 625,
-      "like": 5,
-      "collect": 1,
-      "hot": 387
+      "view": 693,
+      "like": 13,
+      "collect": 2,
+      "hot": 495
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "title": "AI 时代的 Mac，为什么一定要选 64G 以上？",
+      "url": "https://juejin.cn/post/7724560484246618112",
+      "author": "XiaoLei_Liu",
+      "category": "开发工具",
+      "view": 788,
+      "like": 7,
+      "collect": 7,
+      "hot": 450
+    },
+    {
+      "rank": 5,
+      "title": "用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）",
+      "url": "https://juejin.cn/post/7724495753477816346",
+      "author": "沉默王二",
+      "category": "人工智能",
+      "view": 817,
+      "like": 6,
+      "collect": 13,
+      "hot": 441
+    },
+    {
+      "rank": 6,
       "title": "无人机在楼顶起飞的那 8.5 秒，我调了三周：高德 JSAPI 2.0 + Three.js 三维航线模拟复盘",
       "url": "https://juejin.cn/post/7724356810828562468",
       "author": "小鹿小陆",
       "category": "前端",
-      "view": 582,
+      "view": 615,
       "like": 6,
       "collect": 6,
-      "hot": 369
+      "hot": 378
     },
     {
-      "rank": 9,
-      "title": "用 Spring AI + Vue3 做一个 12306 售票 Agent：让大模型动嘴，但绝不让它碰账本",
-      "url": "https://juejin.cn/post/7724248634124517395",
-      "author": "Rain的Java大神之路",
-      "category": "后端",
-      "view": 532,
-      "like": 6,
-      "collect": 11,
-      "hot": 315
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "title": "受够了给 React 的设计哲学擦屁股？是时候试试 Svelte 5 了",
       "url": "https://juejin.cn/post/7724707568652271626",
       "author": "ssshooter",
       "category": "前端",
-      "view": 378,
+      "view": 413,
       "like": 7,
       "collect": 3,
-      "hot": 288
+      "hot": 306
     },
     {
-      "rank": 11,
-      "title": "手把手训练一个小模型（一）：开工前要想清楚的事",
-      "url": "https://juejin.cn/post/7724279349838741519",
-      "author": "喵个咪",
-      "category": "人工智能",
-      "view": 473,
-      "like": 4,
-      "collect": 6,
-      "hot": 279
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "title": "测了一把 Kimi K3.2 Flash，依旧国模审美天花板",
       "url": "https://juejin.cn/post/7724614148995022899",
       "author": "cxuanAI",
       "category": "人工智能",
-      "view": 514,
+      "view": 551,
+      "like": 4,
+      "collect": 3,
+      "hot": 306
+    },
+    {
+      "rank": 9,
+      "title": "Lauren Tan：2027 年，你可能只需要这 3 个 Skill｜土豆姐",
+      "url": "https://juejin.cn/post/7724265264532340755",
+      "author": "XiaoLei_Liu",
+      "category": "AI 编程",
+      "view": 573,
       "like": 3,
+      "collect": 1,
+      "hot": 288
+    },
+    {
+      "rank": 10,
+      "title": "skydive平替freefall做UI自动化，快是真的快...",
+      "url": "https://juejin.cn/post/7724673266463588403",
+      "author": "狂师",
+      "category": "人工智能",
+      "view": 419,
+      "like": 8,
+      "collect": 7,
+      "hot": 252
+    },
+    {
+      "rank": 11,
+      "title": "抖音里最近新出的交互视频是怎么做的？",
+      "url": "https://juejin.cn/post/7724558571689639986",
+      "author": "aicoting",
+      "category": "AI 编程",
+      "view": 496,
+      "like": 3,
+      "collect": 4,
+      "hot": 252
+    },
+    {
+      "rank": 12,
+      "title": "AI写给不如摸鱼去的一封信：你说「我们」的时候，算上我了吗？",
+      "url": "https://juejin.cn/post/7724645915449344015",
+      "author": "不如摸鱼去",
+      "category": "代码人生",
+      "view": 326,
+      "like": 7,
       "collect": 2,
-      "hot": 270
+      "hot": 243
     }
   ],
   "appmiu": {
