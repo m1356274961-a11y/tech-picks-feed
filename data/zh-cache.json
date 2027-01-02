@@ -27,5 +27,10 @@
   "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.": "一款浏览器中的设计工具。在一个画布上进行布局、照片编辑、实时着色器和代码操作，适用于人类和智能体。免费使用，无需注册账号。",
   "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.": "一款原生键盘启动器，适用于 macOS、Windows 和 Linux，使用 Blood 编写。",
   "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.": "适用于每种语言的防错误和人性化技能：英语和印尼语，以及测试版普通话、日语、韩语和法语。检测机器生成的习惯，保留事实和语气。无需前沿模型。",
-  "a random injection tool for sb and apps": "用于沙盒和应用程序的随机注入工具"
+  "a random injection tool for sb and apps": "用于沙盒和应用程序的随机注入工具",
+  "A Claude skill that turns a vibecoded dashboard into one that looks designed.": "一种 Claude 技能，可将使用 Vibecode 的仪表板转变为看起来经过精心设计的仪表板。",
+  "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.": "一款轻量级的 Microsoft PowerToys 替代品，用 Rust 编写：42 款 Windows 实用工具集于一个小型进程中。",
+  "⚡ SkyCUA | Real-time computer use — act fast, think when needed.": "⚡ SkyCUA | 实时计算机使用——行动迅速，需要时再思考。",
+  "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.": "Kaban：浏览器与工作空间——一款基于 WebKit 的 Mac 浏览器，其中每个窗口都是一个独立的配置文件，拥有自己的 Cookie、代理和密码。包含文档、电子表格、笔记和邮件。",
+  "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.": "超快、内存安全的AnyDesk/RustDesk在Blood中焕然一新：1.2 MB的单个二进制文件、5.4 MiB的RAM、64x64脏块编码解码器、统一的hbbs+hbbr服务器、正式的pkg/验证证明以及零安装的60 FPS浏览器查看器。"
 }
